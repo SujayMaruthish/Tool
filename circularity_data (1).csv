@@ -1,0 +1,26 @@
+year,product,lifecycle_stage,scope,scope3_category,activity_amount,activity_unit,emissions_kgco2e,recycled_content_pct,take_back_rate_pct,repairability_score_0_10,recyclability_pct,remanufactured_pct,supplier,country
+2025,Laptop 14-inch,Manufacturing energy,Scope 3,Fuel- & energy-related activities,2758.29,MJ,225.38,53.5,23.6,3,78.3,28.6,Supplier A,SE
+2025,Laptop 14-inch,Purchased goods & services,Scope 3,Purchased goods and services,495.12,USD,143.15,53.5,23.6,3,78.3,28.6,Supplier B,PL
+2025,Laptop 14-inch,Upstream transport,Scope 3,Upstream transportation & distribution,1830.58,t.km,174.76,53.5,23.6,3,78.3,28.6,Supplier B,IN
+2025,Laptop 14-inch,Use phase,Scope 3,Use of sold products,802.77,kWh over lifetime,217.18,53.5,23.6,3,78.3,28.6,-,CN
+2025,Laptop 14-inch,End-of-life,Scope 3,End-of-life treatment of sold products,21.81,units,121.39,53.5,23.6,3,78.3,28.6,Supplier C,IN
+2025,Smartphone X,Manufacturing energy,Scope 2,Fuel- & energy-related activities,1797.26,kWh,511.17,59.3,62.4,9,88.5,28.3,-,IN
+2025,Smartphone X,Purchased goods & services,Scope 3,Purchased goods and services,524.44,EUR,234.35,59.3,62.4,9,88.5,28.3,-,DE
+2025,Smartphone X,Upstream transport,Scope 3,Upstream transportation & distribution,1205.42,t.km,114.28,59.3,62.4,9,88.5,28.3,Supplier A,SE
+2025,Smartphone X,Use phase,Scope 3,Use of sold products,893.84,kWh over lifetime,212.47,59.3,62.4,9,88.5,28.3,Supplier A,DE
+2025,Smartphone X,End-of-life,Scope 3,End-of-life treatment of sold products,23.53,units,97.84,59.3,62.4,9,88.5,28.3,Supplier A,VN
+2025,Desk Chair,Manufacturing energy,Scope 2,Fuel- & energy-related activities,2890.01,kWh,959.41,48.1,25.9,6,64.7,23.8,Supplier C,PL
+2025,Desk Chair,Purchased goods & services,Scope 3,Purchased goods and services,747.38,kg,1628.22,48.1,25.9,6,64.7,23.8,-,SE
+2025,Desk Chair,Upstream transport,Scope 3,Upstream transportation & distribution,1177.17,t.km,82.1,48.1,25.9,6,64.7,23.8,Supplier C,IN
+2025,Desk Chair,Use phase,Scope 3,Use of sold products,1119.14,kWh over lifetime,292.85,48.1,25.9,6,64.7,23.8,Supplier B,PL
+2025,Desk Chair,End-of-life,Scope 3,End-of-life treatment of sold products,20.93,kg waste,3.42,48.1,25.9,6,64.7,23.8,Supplier C,SE
+2025,Coffee Machine,Manufacturing energy,Scope 2,Fuel- & energy-related activities,1896.07,kWh,585.18,28.9,8.6,3,29.4,36.2,-,SE
+2025,Coffee Machine,Purchased goods & services,Scope 3,Purchased goods and services,580.09,USD,203.87,28.9,8.6,3,29.4,36.2,-,US
+2025,Coffee Machine,Upstream transport,Scope 3,Upstream transportation & distribution,921.15,t.km,78.64,28.9,8.6,3,29.4,36.2,Supplier C,DE
+2025,Coffee Machine,Use phase,Scope 3,Use of sold products,869.22,kWh over lifetime,215.98,28.9,8.6,3,29.4,36.2,Supplier B,PL
+2025,Coffee Machine,End-of-life,Scope 3,End-of-life treatment of sold products,22.78,units,92.92,28.9,8.6,3,29.4,36.2,Supplier B,IN
+2025,LED Bulb Pack,Manufacturing energy,Scope 1,Fuel- & energy-related activities,1801.12,MJ,143.16,54.8,26.5,9,83.4,20.0,-,CN
+2025,LED Bulb Pack,Purchased goods & services,Scope 3,Purchased goods and services,780.93,kg,1571.97,54.8,26.5,9,83.4,20.0,Supplier A,VN
+2025,LED Bulb Pack,Upstream transport,Scope 3,Upstream transportation & distribution,1439.53,t.km,102.14,54.8,26.5,9,83.4,20.0,-,PL
+2025,LED Bulb Pack,Use phase,Scope 3,Use of sold products,1160.51,kWh over lifetime,292.11,54.8,26.5,9,83.4,20.0,Supplier A,CN
+2025,LED Bulb Pack,End-of-life,Scope 3,End-of-life treatment of sold products,24.97,units,128.31,54.8,26.5,9,83.4,20.0,Supplier B,US
